@@ -1,8 +1,8 @@
 {
     "geth": {
         "none": {
-            "link": "https://complete.snapshots.48.club/geth.fast.138720000.tar.zst",
-            "md5": "2cc8be67c063a22ef3a8571a4124daad",
+            "link": "https://complete.snapshots.48.club/geth.fast.139200000.tar.zst",
+            "md5": "e93a8bb9d8b0ffa3ad8cf1a620eb4656",
             "env": {
                 "GETH_HISTORY_TRANSACTIONS": 600000,
                 "GETH_HISTORY_BLOCKS": 600000,
@@ -12,8 +12,8 @@
             "flags": "--history.transactions=600000 --history.blocks=600000 --history.logs=600000 --tries-verify-mode=none"
         },
         "local": {
-            "link": "https://complete.snapshots.48.club/geth.full.138720000.tar.zst",
-            "md5": "af2159043444dd42950127480ab5b638",
+            "link": "https://complete.snapshots.48.club/geth.full.139200000.tar.zst",
+            "md5": "8c6305f6a872f90c62e51a1846f00d55",
             "env": {
                 "GETH_HISTORY_TRANSACTIONS": 600000,
                 "GETH_HISTORY_BLOCKS": 600000,
