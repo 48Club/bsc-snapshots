@@ -24,6 +24,12 @@
         }
     },
     "reth": {
+        "fast":{
+            "link":"https://complete.snapshots.48.club/reth.fast.139426088.tar.zst",
+            "md5":"87e16224f50e38a72625b3108eaef566",
+            "env":{},
+            "flags":"--minimal --debug.skip-state-root"
+        },
         "full": {
             "link": "https://complete.snapshots.48.club/reth.full.139426134.tar.zst",
             "md5": "ec53e1f3b80e93c5862d20f3ff39cc2d",
