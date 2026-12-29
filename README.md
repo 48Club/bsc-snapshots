@@ -13,8 +13,8 @@ Snapshots of the BSC mainnet, containing complete block data, suitable for quick
 
 | File | md5 | Size |
 | --- | --- | --- |
-| [geth.fast.141600000.tar.zst](https://complete.snapshots.48.club/geth.fast.141600000.tar.zst) | `45fdfeba0519caed960557c76b6e9153` | 505.60G |
-| [geth.full.141600000.tar.zst](https://complete.snapshots.48.club/geth.full.141600000.tar.zst) | `2ccfe6f03086e1f9795743e0d10b3ed3` | 1510.10G |
+| [geth.fast.142080000.tar.zst](https://complete.snapshots.48.club/geth.fast.142080000.tar.zst) | `e1fb45b818aee89d72e427c25275c771` | 513.50G |
+| [geth.full.142080000.tar.zst](https://complete.snapshots.48.club/geth.full.142080000.tar.zst) | `f107747cb4ddd9e773d6634a41a5dc56` | 1521.73G |
 | [reth.fast.139426088.tar.zst](https://complete.snapshots.48.club/reth.fast.139426088.tar.zst) | `87e16224f50e38a72625b3108eaef566` | 750.33G |
 | [reth.full.139426134.tar.zst](https://complete.snapshots.48.club/reth.full.139426134.tar.zst) | `ec53e1f3b80e93c5862d20f3ff39cc2d` | 1,026.34G |
 
